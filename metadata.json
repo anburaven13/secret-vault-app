@@ -1,0 +1,6 @@
+{
+  "name": "Secure Vault",
+  "description": "Securely hide apps and photos with biometric authentication and privacy controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

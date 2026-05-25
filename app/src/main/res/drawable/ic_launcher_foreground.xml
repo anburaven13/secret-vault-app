@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gradient definitions -->
+    <!-- Metal bezel diagonal shimmery gray -->
+    <path
+        android:pathData="M29,29 h50 c4.4,0 8,3.6 8,8 v50 c0,4.4 -3.6,8 -8,8 h-50 c-4.4,0 -8,-3.6 -8,-8 v-50 c0,-4.4 3.6,-8 8,-8 z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#475569">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="21"
+                android:startY="21"
+                android:endX="87"
+                android:endY="87"
+                android:type="linear">
+                <item android:color="#94A3B8" android:offset="0.0"/>
+                <item android:color="#64748B" android:offset="0.4"/>
+                <item android:color="#475569" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Safe door dark inner panel plate -->
+    <path
+        android:pathData="M33,33 h42 c3.3,0 6,2.7 6,6 v42 c0,3.3 -2.7,6 -6,6 h-42 c-3.3,0 -6,-2.7 -6,-6 v-42 c0,-3.3 2.7,-6 6,-6 z"
+        android:fillColor="#0F172A" />
+
+    <!-- Left side hinge mountings to give real vault mechanics feel -->
+    <path
+        android:pathData="M23,38 h4 v10 h-4 z"
+        android:fillColor="#64748B" />
+    <path
+        android:pathData="M23,60 h4 v10 h-4 z"
+        android:fillColor="#64748B" />
+    <path
+        android:pathData="M21,41 h2 v4 h-2 z"
+        android:fillColor="#475569" />
+    <path
+        android:pathData="M21,63 h2 v4 h-2 z"
+        android:fillColor="#475569" />
+
+    <!-- Safe lock dial wheel rotary spoke shadows/shines -->
+    <path
+        android:pathData="M54,34 L54,74"
+        android:strokeWidth="2.5"
+        android:strokeColor="#1E293B" />
+    <path
+        android:pathData="M34,54 L74,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#1E293B" />
+
+    <!-- Dial bezel - outer circle -->
+    <path
+        android:pathData="M54,54 m-19,0 a19,19 0 1,1 38,0 a19,19 0 1,1 -38,0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#475569">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="35"
+                android:startY="35"
+                android:endX="73"
+                android:endY="73"
+                android:type="linear">
+                <item android:color="#E2E8F0" android:offset="0.0"/>
+                <item android:color="#94A3B8" android:offset="0.5"/>
+                <item android:color="#334155" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Combination ticks and dial center background -->
+    <path
+        android:pathData="M54,54 m-14,0 a14,14 0 1,1 28,0 a14,14 0 1,1 -28,0"
+        android:fillColor="#020617"
+        android:strokeWidth="1"
+        android:strokeColor="#334155" />
+
+    <!-- Center Combination Handle Knob with neon-cyan glow shine ring -->
+    <path
+        android:pathData="M54,54 m-7,0 a7,7 0 1,1 14,0 a7,7 0 1,1 -14,0"
+        android:fillColor="#1E293B"
+        android:strokeWidth="2"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Glowing center combination index pin -->
+    <path
+        android:pathData="M54,54 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0"
+        android:fillColor="#38BDF8" />
+
+    <!-- High-level design: Padlock safety latch indicator icon aligned on top -->
+    <!-- Padlock ring shackle -->
+    <path
+        android:pathData="M51,34 v-2.5 c0,-1.7 1.3,-3 3,-3 c1.7,0 3,1.3 3,3 v2.5"
+        android:strokeWidth="1.5"
+        android:strokeColor="#94A3B8"
+        android:fillColor="#00000000" />
+    <!-- Padlock solid body -->
+    <path
+        android:pathData="M48.5,33.5 h11 c0.8,0 1.5,0.7 1.5,1.5 v4 c0,0.8 -0.7,1.5 -1.5,1.5 h-11 c-0.8,0 -1.5,-0.7 -1.5,-1.5 v-4 c0,-0.8 0.7,-1.5 1.5,-1.5 z"
+        android:fillColor="#334155" />
+    <path
+        android:pathData="M54,35 v1.5"
+        android:strokeWidth="1"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Glowing secure high-contrast LED indicator base (beneath combination lock) -->
+    <!-- Glowing keyhole key shape -->
+    <path
+        android:pathData="M54,71.5 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0"
+        android:fillColor="#38BDF8" />
+    <path
+        android:pathData="M53,73.5 h2 l1,4.5 h-4 z"
+        android:fillColor="#38BDF8" />
+
+</vector>
